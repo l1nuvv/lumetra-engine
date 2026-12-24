@@ -1,0 +1,42 @@
+# IDE
+.idea/
+.vs/
+
+# CMake
+/build/
+/cmake-build-*/
+CMakeUserPresets.json
+compile_commands.json
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+
+# Debug symbols and artifacts
+*.pdb
+*.ilk
+*.idb
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# vcpkg
+/vcpkg_installed/
+
+# Local sample inputs
+/empty.txt
+/example.txt
+/tests/fasttrace_test_empty.txt
