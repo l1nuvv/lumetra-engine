@@ -5,19 +5,24 @@
 #include "lumetra/platform/SdlContext.hpp"
 
 #include <SDL3/SDL.h>
-#include <spdlog/spdlog.h>
+
+#include <format>
+#include <stdexcept>
 
 namespace lumetra
 {
     SdlContext::SdlContext()
     {
-        try
+        if (!SDL_Init(SDL_INIT_VIDEO))
         {
-            SDL_Init(SDL_INIT_VIDEO);
+            auto msg = std::format("SDL initialization failed: {}", SDL_GetError());
+            SDL_Quit();
+            throw std::runtime_error(msg);
         }
-        catch (const std::exception& e)
-        {
-            spdlog::error("Error: {}", e.what());
-        }
+    }
+
+    SdlContext::~SdlContext()
+    {
+        SDL_Quit();
     }
 }  // namespace lumetra
