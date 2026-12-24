@@ -6,6 +6,7 @@ find_package(spdlog CONFIG REQUIRED)
 add_library(Lumetra STATIC
         src/core/Application.cpp
         src/platform/SdlContext.cpp
+        src/platform/Window.cpp
 )
 
 add_library(Lumetra::Engine ALIAS Lumetra)

@@ -10,8 +10,8 @@ Development proceeds through small, verifiable milestones. Future milestones are
 
 **Goal:** Establish a minimal graphical application with correct resource ownership, lifecycle management, event processing, and frame presentation.
 
-- [ ] M01-01 — Complete SDL initialization and lifetime management.
-- [ ] M01-02 — Implement RAII-based window ownership.
+- [x] M01-01 — Complete SDL initialization and lifetime management.
+- [x] M01-02 — Implement RAII-based window ownership.
 - [ ] M01-03 — Integrate platform resources into the application lifecycle.
 - [ ] M01-04 — Implement the main loop and event processing.
 - [ ] M01-05 — Create an OpenGL 4.6 Core context and initialize glbinding.
